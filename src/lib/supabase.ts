@@ -1,9 +1,9 @@
 import { createClient } from '@supabase/supabase-js';
 
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL as string
-  || 'https://kffymxzyqnmsvhdkglnh.supabase.co';
+  || 'https://qqsjjcwywpubukigzuki.supabase.co';
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string
-  || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtmZnlteHp5cW5tc3ZoZGtnbG5oIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4MTkzMjksImV4cCI6MjExMTM5NTMyOX0._hsa08KwIQbKaRYu5xVehaBQUCCt15AxMnt2Bd9aF4A';
+  || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFxc2pqY3d5d3B1YnVraWd6dWtpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxMjI1MjcsImV4cCI6MjExMTY5ODUyN30.LtFmcz1eOjr0zA4WIxPOjSXdXa-yL8klOgzmkUKtw50';
 
 const fetchWithRetry: typeof fetch = async (input, init) => {
   let lastError: unknown;
